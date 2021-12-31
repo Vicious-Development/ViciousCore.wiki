@@ -2,8 +2,6 @@
 Every modder knows the pain of finding something broken in other people's work. This is why ViciousCore grants the ability to modify it.
 On certain event calls, VCore can execute overrides if asked to. The following events are included:
 preInit, Init, postInit, ...
-Ultimately using Overrides will slow down the game wherever they're run so use them wisely!
-Anyways, if this system wasn't stable and at least O(n) I wouldn't have included it so with that in mind lets get started.
 
 First, find the class that contains the field that stores the object you intend to overwrite. 
 In this example, we'll be using TechReborn's centrifuge RecipeHandler because that thing is broken (no offence TR devs).
