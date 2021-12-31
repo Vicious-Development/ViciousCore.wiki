@@ -40,3 +40,5 @@ modid: your mod's id
 targetModid: the target mod's id
 priority: the priority of this object (irrelevant if required is true).
 required (not used in this one, false by default): whether this override MUST be used.
+
+Once you've done this, your code changes will be implemented.
