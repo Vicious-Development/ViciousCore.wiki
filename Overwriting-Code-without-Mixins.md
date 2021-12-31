@@ -21,6 +21,6 @@ This is very oversimplified but it should be enough to understand what mixins ar
 They have limitations though.
 Mixins can't modify overridden methods. And for this reason, its impossible to inject code into TileEntity.tick() in the TileFurnace.tick() method.
 
-This is where ViciousCore comes into play. By accessing the fields which store targeted objects, such as tile entities we can get the target objects and then convert them into our own objects with overridden methods.
+This is where ViciousCore comes into play. By accessing the fields which store targeted objects, such as tile entities we can get the target objects and then convert them into our own objects with overridden methods. This is all done using Reflection (as well as some other things).
 
 This of course has side effects and should be used very carefully. Mixins will break when using this system so ironically, this is the one time I think Sponge will tell you to use mixins before using something else.
