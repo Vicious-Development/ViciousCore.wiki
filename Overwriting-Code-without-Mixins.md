@@ -1,3 +1,4 @@
+### The following pages contain information about the next pages.
 Mixins are a powerful tool that uses ASM to make bytecode modifications to game code during game initialization.
 If you have never used Mixins before PLEASE try using them BEFORE using this system as they are safer to use in certain circumstances. I will explain what mixins are capable of here.
 
