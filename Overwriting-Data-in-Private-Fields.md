@@ -35,7 +35,7 @@ HOWEVER...
 The methods don't have to be the same. Here's where you actually override.
 Just override the methods from the original and fix them yourself!
 That's about it. Just one thing to note, not every override will be as simple as this. If the field you intend to override is not static, you will have to access it somehow.
-The only thing VCore supports is going down a class rabbit hole, here's an example of that:
+The only thing VCore supports (currently) is going down a class rabbit hole, here's an example of that:
 ```java
 package bob.bam
 class Klo{
