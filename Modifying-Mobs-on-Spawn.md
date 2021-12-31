@@ -1,4 +1,3 @@
-# Modifying Mobs on Spawn
 You can access entity objects when they spawn by calling 
 MobSpawnListener#registerMobSpawnHandler
 Here's an example:
