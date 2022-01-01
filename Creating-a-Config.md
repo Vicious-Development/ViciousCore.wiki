@@ -6,7 +6,7 @@ public class ExampleConfig extends JSONConfig {
     private static ExampleConfig instance;
     public static ExampleConfig getInstance(){
         if(instance == null){
-            instance = new ExampleConfig(Directories.viciousCoreConfigPath);
+            instance = new ExampleConfig(YourDirectories.YourConfigPath);
             ViciousConfigManager.register(instance);
         }
         return instance;
