@@ -28,3 +28,5 @@ public ConfigurationValue<Boolean> debugPrintCoolStuff = add(new ConfigurationVa
 * setting: The current setting. accessed via value()
 * description: The description (Although the writer doesn't write descriptions YET).
 * parent: For boolean values specifically. If the parent boolean is false, the child will return false when getBoolean() is called.
+
+Once you instantiate your config the file will be automatically generated if it is not already present. To reload the config while the game is running call /viciouscore configreload
