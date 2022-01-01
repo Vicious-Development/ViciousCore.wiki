@@ -5,7 +5,10 @@ Well here's how.
 public class ExampleConfig extends JSONConfig {
     private static ExampleConfig instance;
     public static ExampleConfig getInstance(){
-        if(instance == null) instance = new ExampleConfig(Directories.viciousCoreConfigPath);
+        if(instance == null){
+            instance = new ExampleConfig(Directories.viciousCoreConfigPath);
+            ViciousConfigManager.register(instance);
+        }
         return instance;
     }
     public ExampleConfig(Path f) {
@@ -29,4 +32,4 @@ public ConfigurationValue<Boolean> debugPrintCoolStuff = add(new ConfigurationVa
 * description: The description (Although the writer doesn't write descriptions YET).
 * parent: For boolean values specifically. If the parent boolean is false, the child will return false when getBoolean() is called.
 
-Once you instantiate your config the file will be automatically generated if it is not already present. To reload the config while the game is running call /viciouscore configreload
+Once you instantiate your config the file will be automatically generated if it is not already present. To reload the config while the game is running call /vconfig reload
