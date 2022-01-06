@@ -3,7 +3,7 @@
 One issue I had with Minecraft's key system is that the client wouldn't send keypress information to the server. This ultimately makes keypress detection on the server impossible, good news you can now!
 
 Using the CommonKeyBinding system, you can register a keybinding that persists on both the client and server either by making your own custom keybinds or by using already existing bindings. Here's how you can do it for a custom binding:
-1. Instantiate a CommonKeyBinding
+### Instantiation
 ```java
     public static CommonKeyBinding MYCOOLKEY = CommonKeyBindings.add(new CommonKeyBinding("key.x.y.z.l.m.a.o", -99 , "key.modid.category"));
 //-99 is the integer code for right mouse button (at least I think don't quote me, point is its the keycode)
