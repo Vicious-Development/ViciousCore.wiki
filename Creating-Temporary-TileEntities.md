@@ -8,4 +8,4 @@ BlockOverrideHandler.registerTileEntity(BlockInstance, TileClass::new);
 ```
 Be aware you should still register this Tile to the game's tile registry if you haven't already done so.
 
-That's about it for this, DO NOT use this system to OVERWRITE tiles. 
+That's about it for this, DO NOT use this system to [OVERWRITE TILES](https://github.com/Vicious-MCModding/ViciousCore/wiki/Overwriting-Tile-Entities). 
