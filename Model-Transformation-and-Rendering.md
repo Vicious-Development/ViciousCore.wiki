@@ -1,1 +1,0 @@
-# Moved to [ViciousCoreClient](https://github.com/Vicious-MCModding/ViciousCoreClient/wiki).
