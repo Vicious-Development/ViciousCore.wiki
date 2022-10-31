@@ -65,4 +65,7 @@ public class ZeroregistryCommon{
     }
 }
 ```
+What once looked bloated is now clean. But the cost to my sanity in creating such a universal system is of course massive. Just look at the RegistryAutomator code and you'll see what I mean.
+
+Ultimately I came to the decision that annotating everything is worth it. As I have already stated, annotations allow programmers to easily read code and understand its intent. Aunotamation allows us to program intent into the annotations.
 
