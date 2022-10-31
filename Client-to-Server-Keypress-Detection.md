@@ -27,7 +27,5 @@ Aunotamations.processObject(CommonKeyBindings.class)
 ### Press Detection
 This key must be instantiated on both the client and the server. Once that's done... You're done! You can now get a player's key state for the binding you've registered by calling 
 ```java
-ServerButtonPressHandler.isDown(PLAYERENTITY, Instancelocation.MYCOOLKEY)
+playerEntityInstance.getCapability(VCCapabilities.KEYPRESS).isDown(commonKeyBindingInstance)
 ```
-
-***CURRENTLY VANILLA KEYS AREN'T YET IMPLEMENTED***
