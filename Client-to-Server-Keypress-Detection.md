@@ -10,7 +10,7 @@ Registers a binding whose default binding is a mouse button
 ### @Key
 Registers a binding whose default binding is a keyboard key.
 
-To apply these annotations properly you need to understand the Aunotamations system.
+To apply these annotations properly you need to understand the [Aunotamations](https://github.com/Vicious-MCModding/ViciousCore/wiki/Annotation-Automations) system.
 
 This is an example of how a mouse or a keyboard binding can be added.
 ```java
