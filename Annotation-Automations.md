@@ -34,3 +34,35 @@ For your convenience, any Aunotamated systems mentioned on this wiki will have a
 
 Perhaps in the future, I may consider introducing further automations for processing Aunotamations but for now I think that the best way to do it is manually.
 
+# Benefits and Downsides
+Of course every system has its benefits for use. For one, while the concept makes coding easier in the long term, creating AnnotationProcessors can take a long time. The @Register processor is one of the greatest examples of a programmer creating something very simple in a very complicated way. It allows us to shorthand registry code to a great extent.
+
+This is an example of one of my mod's BlockEntity Registries
+```java
+
+//With Aunotamations
+@Registry(Zeroenergy.MODID)
+public class ZeroregistryCommon {
+    @Register(TileEntityMachine.class)
+    public static RegistryObject<BlockEntityType<TileEntityMachine>> tileEntityMachine;
+}
+//Of course, in the mod initializer, Aunotamations.processObject(ZeroregistryCommon.class) is called
+
+//Without Aunotamations
+public class ZeroregistryCommon{
+    public static final DeferredRegister<BlockEntityType<?>> TILES = DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, "zeroenergy");
+
+    public static RegistryObject<BlockEntityType<TileEntityElectricFurnace>> tileMachineBlock= gen("tilemachineblock", TileEntityElectricFurnace::new, ZEBlocks.ELECTRICFURNACE);
+
+    private static <T extends VCTE> RegistryObject<BlockEntityType<T>> gen(String name, BlockEntityType.BlockEntitySupplier<T> supplier, RegistryObject<Block>... blocks){
+        return TILES.register(name,()->{
+            Block[] attachments = new Block[blocks.length];
+            for (int i = 0; i < blocks.length; i++) {
+                attachments[i]=blocks[i].get();
+            }
+            return BlockEntityType.Builder.of(supplier, attachments).build(null);
+        });
+    }
+}
+```
+
