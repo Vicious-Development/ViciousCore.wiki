@@ -69,3 +69,5 @@ What once looked bloated is now clean. But the cost to my sanity in creating suc
 
 Ultimately I came to the decision that annotating everything is worth it. As I have already stated, annotations allow programmers to easily read code and understand its intent. Aunotamation allows us to program intent into the annotations.
 
+[If you are interested in creating your own Aunotamation Processors click this](https://github.com/Vicious-MCModding/ViciousLib/wiki/Annotation-Automations#creating-an-annotation-processor)
+
