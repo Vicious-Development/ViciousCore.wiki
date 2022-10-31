@@ -27,6 +27,7 @@ It is important you understand what can be provided to the processor.
 ### When should Aunotamations be applied?
 It depends on what the annotation does.
 The @Persist annotation is used by the SyncableCompound system to automatically add a SyncableValue to the compound when the compound is initialized. So, Aunotamation.processObject(compound) should only be called after the compound has been initialized.
+
 Meanwhile, the @Register annotation is supposed to be processed before forge registers whatever it be that you are registering. So, Aunotamation.processObject(MyRegistry.class) should be called as quickly as possible, likely in initialization code.
 
 For your convenience, any Aunotamated systems mentioned on this wiki will have a recommended callpoint provided.
