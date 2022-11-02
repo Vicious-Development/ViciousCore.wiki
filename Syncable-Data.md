@@ -76,3 +76,8 @@ After addition, it sets sendRemote and readRemote to true.
 
 ### @Exposed extends SyncableAnnotation
 This feature is still unstable, it creates an ExposableSyncableCompound, adds the field's value to said compound, and then adds the compound to the getData() SyncableCompound. It is going to be used to automate capability exposure to an extent...
+
+## Recommended Point of Aunotamation processing
+Aunotamation.processObject(syncablecompoundholder)
+
+Should be called the instance getData() will return a non-null value.
