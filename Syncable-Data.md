@@ -81,3 +81,4 @@ This feature is still unstable, it creates an ExposableSyncableCompound, adds th
 Aunotamation.processObject(syncablecompoundholder)
 
 Should be called the instance getData() will return a non-null value.
+(Generally this is usually once the object has been initialized)
