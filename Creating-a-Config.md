@@ -1,3 +1,6 @@
+**THIS WILL BE REWRITTEN SOON**
+
+
 ViciousCore allows for you to make configs that can be edited on runtime. How nice right?
 Well here's how.
 1. **Create an implementation of JSONConfig**
