@@ -3,6 +3,7 @@ Because Vanilla Minecraft is so basic, the original GUI system was very bare bon
 1. Created the background image: including the arrow and the slots.
 2. Created the slots in code, based on their positioning in the image.
 3. Created the progress arrow in code, based on the positioning of the arrow in the image.
+
 The problem with the way they went about doing this is that every component of the GUI is dependent on the background image which means that the GUI's slots and progress arrow will not move with the background unless they are individually moved in the code with it. Of course, the furnace GUI was never meant to move in the first place but due to the way the devs thought about designing the GUI, Mojang never developed a solid framework for the future that would allow such creativity. Our goal is to solve that problem.
 
 # Relative Rendering
