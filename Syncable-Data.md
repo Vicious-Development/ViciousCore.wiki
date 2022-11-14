@@ -71,6 +71,9 @@ After addition, it sets sendRemote and readRemote to false.
 ### @ReadOnly extends Persist
 After addition, it sets sendRemote to true
 
+### @Controlled extends ReadOnly
+Does the same thing as @ReadOnly but is intended to mark Fields which are modifiable by the client via custom packets.
+
 ### @Editable extends Persist
 After addition, it sets sendRemote and readRemote to true.
 
