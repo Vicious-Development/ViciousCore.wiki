@@ -1,3 +1,6 @@
+# Preface
+Whenever a player tries to break a block, the client sends a packet to the server telling it that it is breaking a block. The consequence of this was that clients could tell the server that it was breaking blocks out of its range and multiple blocks at once when it was physically impossible to do so without hacking. The problem with this network implementation was that the server trusted everything the client said when in reality, the client was lying. For this reason, rather than sending a different packet per interaction, breaking, placing, jumping, etc. Clients should only be sending their key and mouse inputs and the server should execute the actions those key presses apply to. The issue one would immediately encounter is that the server doesn't have a reference to client keybindings. The solution: CommonKeyBindings. CommonKeyBindings are registered on both the server and the client to allowing the server to know which keys are and are not pressed.
+
 # Common Key Bindings
 
 Using the CommonKeyBinding system, you can register a keybinding that persists on both the client and server either by making your own custom keybinds.
